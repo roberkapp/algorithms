@@ -8,8 +8,7 @@ export const calculateNextDirection = (
   const [row, col] = ballPosition;
   const [dr, dc] = direction;
 
-  let nextDr = dr,
-    nextDc = dc;
+  let nextDr = dr, nextDc = dc;
   const nextRow = row + dr;
   const nextCol = col + dc;
 
