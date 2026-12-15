@@ -1,0 +1,1 @@
+export type Response = 'Not Speeding' | 'Warning' | 'Ticket';
